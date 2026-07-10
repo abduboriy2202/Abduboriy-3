@@ -1,0 +1,48 @@
+body{
+background-color: darkblue
+}
+.abduboriy{
+color: green;    
+}
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+}
+
+th,td{
+    border:2px solid #b88a00;
+    padding:10px;
+    text-align:center;
+    color:white;
+}
+
+th{
+    font-weight:bold;
+}
+
+td{
+    background:#141336;
+}
+input{
+width: 1600px;
+height: 50px;
+}
+button{
+    background-color: yellow;
+    margin: auto;
+width: 130px;
+height: 30px;
+border: 1px solid;
+border-radius: 8px;
+}
+
+
+
+
+
+
+
+
+
+
